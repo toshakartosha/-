@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps — IT-решения для бизнеса</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="hero" id="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <a href="#" class="hero__logo animate__animated animate__fadeInDown">
+                    <img src="logo.png" alt="Apps">
+                </a>
+                <h1 class="hero__title animate__animated animate__fadeInLeft">Мы Вам поможем,<br>даже если Вы этого не<br>хотите!</h1>
+                <p class="hero__text">Наша компания сама создаст для Вас дизайн,<br>нарисует картинки и напишет код. Вам останется<br>только оплатить счета! 😀</p>
+                <a href="#order" class="button hero__button">Готов заказать...</a>
+                <button type="button" class="button theme-button" id="themeButton">Изменить оформление</button>
+            </div>
+            <div class="hero__image">
+                <img src="header-img.png" alt="Смартфон с приложением">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">
+                    Что Вам необходимо?
+                    <img src="f6.png" alt="Блокнот" class="section-title__icon">
+                </h2>
+                <div class="features__list">
+                    <div class="features__item">
+                        <img src="f3.png" alt="Карандаш и линейка" class="features__icon">
+                        <h3 class="features__title">Что-то важное!</h3>
+                        <p class="features__text">Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                    </div>
+                    <div class="features__item">
+                        <img src="f4.png" alt="Воздушный шар" class="features__icon">
+                        <h3 class="features__title">А может быть это?</h3>
+                        <p class="features__text">Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                    </div>
+                    <div class="features__item">
+                        <img src="f5.png" alt="Флажок" class="features__icon">
+                        <h3 class="features__title">Возможно, и это тоже!!!</h3>
+                        <p class="features__text">Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order" id="order">
+            <div class="container">
+                <h2 class="section-title">Форма заказа обратного звонка</h2>
+                <form class="order__form" id="orderForm" action="#" method="post">
+                    <input type="text" class="order__field" name="name" placeholder="Ваше имя (не 'admin123')"
+                           aria-label="Ваше имя" required minlength="2" maxlength="40"
+                           pattern="[А-Яа-яЁёA-Za-z -]{2,40}" title="Введите имя: от 2 до 40 букв, пробелов или дефисов.">
+                    <input type="email" class="order__field" name="email" placeholder="E-mail (рабочий, не info@mail.ru)"
+                           aria-label="Электронная почта" required maxlength="80"
+                           pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}">
+                    <input type="tel" class="order__field" name="phone" placeholder="Телефон (мы не спамим, честно!)"
+                           aria-label="Телефон" required minlength="10" maxlength="18"
+                           pattern="[+]?[0-9() -]{10,18}" title="Введите телефон: цифры, пробелы, скобки и знак +.">
+                    <textarea class="order__field order__textarea" name="message"
+                              placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?"
+                              aria-label="Описание задачи" required minlength="10" maxlength="500"></textarea>
+                    <button type="submit" class="button order__button">Спасите мой бизнес!</button>
+                    <p class="form-result" id="orderResult" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="subscribe">
+            <div class="container">
+                <h2 class="section-title">Подписка на новости</h2>
+                <p class="subscribe__intro">Оставьте контактные данные — будем присылать полезные материалы об IT для бизнеса.</p>
+
+                
+                <form class="subscribe__form" id="subscribeForm" novalidate>
+                    <div class="form-control">
+                        <label for="subName">Ваше имя</label>
+                        <input class="order__field" type="text" id="subName" name="subName"
+                               placeholder="Например, Анна" autocomplete="name">
+                        <small class="error-message" id="subNameError"></small>
+                    </div>
+                    <div class="form-control">
+                        <label for="subEmail">Электронная почта</label>
+                        <input class="order__field" type="email" id="subEmail" name="subEmail"
+                               placeholder="name@example.com" autocomplete="email">
+                        <small class="error-message" id="subEmailError"></small>
+                    </div>
+                    <div class="form-control">
+                        <label for="subAge">Возраст</label>
+                        <input class="order__field" type="number" id="subAge" name="subAge"
+                               placeholder="Ваш возраст" min="14" max="100">
+                        <small class="error-message" id="subAgeError"></small>
+                    </div>
+                    <button type="submit" class="button subscribe__button">Подписаться</button>
+                    <p class="form-result" id="subscribeResult" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© Все на этом сайте защищено</p>
+            <p>БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
